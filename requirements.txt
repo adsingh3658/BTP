@@ -1,0 +1,22 @@
+# Core scientific stack (required)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+pyyaml>=6.0
+
+# Class imbalance handling (required for A-type minority class)
+imbalanced-learn>=0.12
+
+# Optional gradient boosting backends — the pipeline auto-detects them.
+# If a wheel is unavailable for your Python version, the pipeline falls back
+# to scikit-learn's HistGradientBoostingClassifier automatically.
+xgboost>=2.0 ; platform_system != "unknown"
+lightgbm>=4.1 ; platform_system != "unknown"
+
+# Optional interpretability (SHAP). Falls back to sklearn permutation importance.
+shap>=0.44 ; python_version < "3.13"
+
+# Testing
+pytest>=8.0

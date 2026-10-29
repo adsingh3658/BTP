@@ -1,0 +1,19 @@
+[project]
+name = "zst-magma-classifier"
+version = "0.1.0"
+description = "Physics-informed ML classification of I/S/A-type granites using Zircon Saturation Thermometry"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Adarsh Singh" }]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
